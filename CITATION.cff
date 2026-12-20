@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Automatic Clothes Drying System Using Arduino UNO: paper, firmware, simulation and figures"
+type: software
+authors:
+  - family-names: Sayed
+    given-names: "Md. Abu"
+    email: sayed2cse@gmail.com
+    affiliation: "Dept. of Computer Science and Engineering, European University of Bangladesh, Dhaka, Bangladesh"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/automatic-clothes-drying-arduino-uno"
+keywords:
+  - Arduino UNO
+  - rain sensor
+  - servo motor
+  - home automation
+  - IEEE paper
